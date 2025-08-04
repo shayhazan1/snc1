@@ -59,6 +59,9 @@ def create_pdf(client_name, client_address, client_phone,
 
     pdf = PDF()
     pdf.add_page()
+    pdf.add_font("DejaVu", "", "DejaVuSans.ttf", uni=True)
+    pdf.set_font("DejaVu", "", 12)
+               
 
     # לוגו
     if logo_bytes:
